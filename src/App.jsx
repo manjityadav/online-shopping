@@ -1,4 +1,6 @@
 
+import Products from "./Products"
+
 
 
 function App() {
@@ -6,7 +8,7 @@ function App() {
 
   return (
     <>
-
+      <Products/>
     </>
   )
 }
